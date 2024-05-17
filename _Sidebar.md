@@ -1,4 +1,0 @@
-- [Home](./Home)
-- [Configuration](./Configuration)
-- [Style](./Style)
-- [Modules](./Modules)
