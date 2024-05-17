@@ -1,6 +1,6 @@
 # Modules
 
-This is a list of all available modules for pybar as well as all available configuration options.
+This is a list of all available modules for pybar as well as all available configuration options. All modules except for `workspaces` and `volume` accept the `interval` option if you'd like to set a custom interval.
 
 
 ## Workspaces
