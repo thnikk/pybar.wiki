@@ -1,5 +1,3 @@
-# Configuration
-
 Pybar stores all of it configuration files in `$XDG_CONFIG_HOME/pybar/` unless otherwise specified with the `-C` flag at startup.
 
 ## Options

@@ -1,5 +1,3 @@
-# Style
-
 You can add custom styling to the bar with CSS. Since pybar is built with GTK, it uses the [GTK subset of CSS](https://docs.gtk.org/gtk3/css-properties.html).
 
 ### Bar class hierarchy
