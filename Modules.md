@@ -137,6 +137,13 @@ The `network` module shows the current network connection status using NetworkMa
 
 The `update` module shows the number of available system updates through various package managers. This currently shows packages for pacman (using checkupdates), the AUR (using paru), and flatpak. The widget shows a full list of available packages along with the package versions and a button to update all.
 
+### Configuration
+
+| Option | Type | Default | Decription |
+| --- | --- | --- | --- |
+| `terminal` | string | `kitty` | Terminal emulator to use for updating
+| `alerts` | array | `["linux", "discord", "qemu", "libvirt"]` | Packages to move to the top of the list when an update is available.
+
 
 ## XDrip
 
