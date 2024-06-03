@@ -180,6 +180,17 @@ The `systemd` module shows the number of systemd services that failed to launch.
 
 The `sales` module shows the number of today's Etsy sales along with order information and a total made excluding tax and shipping. This uses a very specific email setup and currently doesn't allow for any configuration, so I don't expect anyone else to use this.
 
+## Toggle
+
+The `toggle` module allows you to toggle a program. This is convenient in situations where you want to easily start a program but don't want to fully automate it. I made this for use with `scrcpy`, where I don't always want my phone mirrored to my computer, but I want it to be easy to start.
+
+### Configuration
+
+| Option | Type | Default | Decription |
+| --- | --- | --- | --- |
+| icon | str | ? | Icon for module
+| command | array | `["tail", "-f", "/dev/null"]` | Command to run when toggled on
+
 ## Custom
 
 You can make a custom module with any name as long as it has a `command` section in the module configuration. This is made to be compatable with waybar-style modules. It supports showing generic widgets using the `generic` widget by adding a `widget` section to the output. The output of `command` should be as follows:
